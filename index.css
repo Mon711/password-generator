@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    background-color: #1F2937;
+}
+
+.main {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#title {
+    color: white;
+    margin: 0 20px;
+}
+
+h1 span {
+    color: #4ADF86;
+    margin-top: 0;
+}
+
+#subtitle {
+    color: #D5D4D8;
+    opacity: 0.7;
+    margin-bottom: 55px;
+}
+
+#pswd-btn {
+    color: white;
+    opacity: 0.95;
+    background-color: #10B981;
+    padding: 8px 14px;
+    border-style: none;
+    border-radius: 4px;
+    transition: transform 0.3s ease;
+}
+
+#pswd-btn:active {
+    transform: scale(0.95);
+}
+
+#pswd-btn:hover {
+    cursor: pointer;
+}
+
+hr {
+    background-color: #2F3E53;
+    border: none;
+    height: 1px;
+    width: 40%;
+    margin-top: 30px;
+}
+
+.passwords {
+    display: flex;
+    width: 40%;
+    justify-content: space-around;
+}
