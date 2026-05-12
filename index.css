@@ -27,6 +27,35 @@ h1 span {
     margin-bottom: 55px;
 }
 
+.input-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 30px;
+}
+
+.input-container label {
+    color: #D5D4D8;
+    font-size: 16px;
+}
+
+.input-container input {
+    background-color: #273549;
+    color: white;
+    border: 2px solid #10B981;
+    border-radius: 4px;
+    padding: 4px 8px;
+    font-size: 14px;
+}
+
+.input-container input:focus {
+    outline: none;
+    border-color: #4ADF86;
+}
+
+
+
 #pswd-btn {
     color: white;
     opacity: 0.95;
