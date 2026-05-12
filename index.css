@@ -86,14 +86,15 @@ hr {
     display: flex;
     width: 40%;
     justify-content: space-around;
+    gap: 20px;
 }
 
 .passwords p {
     background-color: #273549;
-    padding: 15px 25px;
+    padding: 12px 20px;
     border-radius: 6px;
     min-width: 160px;
     text-align: center;
-    color: #D5D4D8;
+    color: #55F991;
     font-size: 16px;
 }
